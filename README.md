@@ -176,3 +176,4 @@ columns does.
 - Scale to the full MovieLens-25M or a real e-commerce dataset
 - Address in-batch false negatives (an item that's popular can appear as a "negative" for a user who might have liked it, purely because it showed up in the same batch as someone else's positive)
 - Serve as a FastAPI endpoint instead of a CLI script
+# Cascaderec
